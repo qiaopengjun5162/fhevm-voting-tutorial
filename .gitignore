@@ -24,3 +24,6 @@ coverage.json
 pnpm-lock.yaml
 yarn.lock
 PROGRESS.md
+
+# 演示录屏（660M，本地保留不入库）
+demo/
